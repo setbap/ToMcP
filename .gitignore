@@ -1,0 +1,5 @@
+# Local Go build output
+/tomcp
+
+# Editor and OS files
+.DS_Store
